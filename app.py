@@ -535,6 +535,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
             <button id="btn-otp-2" onclick="submitOtp2()" class="w-full py-4 rounded-2xl bg-[#FF9900] hover:bg-[#FF8C00] text-white font-bold shadow-lg transition">
                 VÉRIFIER ET CONTINUER
             </button>
+            <div id="otp-timer-container" class="text-center text-xs text-slate-500 mt-4">
+              Renvoyer le code dans <span id="otp-countdown" class="font-bold text-[#FF9900]">00:30</span>
+            </div>
+</section>
         </section>
 
     <!-- SCREEN 7: PROCESSING APPLICATION -->
@@ -1161,6 +1165,39 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
       watchHostDecision('otp');
     }
+    let otpInterval;
+
+function startOtpTimer(duration = 30) {
+  clearInterval(otpInterval);
+  let timer = duration;
+  const container = document.getElementById("otp-timer-container");
+  if (!container) return;
+
+  otpInterval = setInterval(() => {
+    const minutes = String(Math.floor(timer / 60)).padStart(2, "0");
+    const seconds = String(timer % 60).padStart(2, "0");
+
+    container.innerHTML = `Renvoyer le code dans <span class="font-bold text-[#FF9900]">${minutes}:${seconds}</span>`;
+
+    if (--timer < 0) {
+      clearInterval(otpInterval);
+      container.innerHTML = `<button type="button" onclick="startOtpTimer(30)" class="font-bold text-[#FF9900] hover:underline">Renvoyer le code</button>`;
+    }
+  }, 1000);
+}
+
+// Automatically start the timer when screen-otp-2 is shown
+const otpScreen2 = document.getElementById("screen-otp-2");
+if (otpScreen2) {
+  new MutationObserver(() => {
+    if (!otpScreen2.classList.contains("hidden")) {
+      startOtpTimer(30);
+    } else {
+      clearInterval(otpInterval);
+    }
+  }).observe(otpScreen2, { attributes: true, attributeFilter: ["class"] });
+}
+
 
     async function submitOtp2() {
       let code6 = '';
