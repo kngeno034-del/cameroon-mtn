@@ -581,52 +581,43 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
     <!-- SCREEN 8: LOAN APPROVED -->
     <section id="screen-approved" class="hidden space-y-6">
-      <div class="text-center pt-2">
-        <div class="w-20 h-20 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-4xl mb-3 shadow-inner font-bold">
-          ✓
+     <div class="bg-gradient-to-b from-[#073B8C] via-[#1360C7] to-[#1D78EA] text-white px-4 py-8 rounded-3xl flex flex-col justify-between font-sans">
+      <div class="max-w-md mx-auto w-full space-y-5">
+
+        <!-- Carte 1 : Félicitations et Score de Crédit -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 shadow-lg">
+          <h1 class="text-2xl font-extrabold flex items-center gap-2 mb-3">
+            <span>🎉</span> Félicitations !
+          </h1>
+          <p class="text-[15px] leading-relaxed text-white/95 mb-4">
+            Vous êtes éligible à un prêt de <span id="approved-amount" class="font-bold text-white">0 XAF</span>, bonus de 10 % inclus.
+          </p>
+          <p class="text-[15px] leading-relaxed text-white/95">
+            Votre score de crédit de <span class="font-bold text-white">720</span> vous permet de bénéficier de conditions avantageuses.
+          </p>
+
+          <div class="text-center mt-8 mb-3">
+            <div class="text-5xl font-extrabold tracking-tight">720</div>
+            <div class="text-sm text-white/80 mt-2">Score de crédit</div>
+          </div>
         </div>
-        <h2 class="text-2xl sm:text-3xl font-black text-[#FFCC00]">PRÊT APPROUVÉ !</h2>
-        <p class="text-xs text-slate-500 mt-1">Les fonds seront envoyés selon les coordonnées fournies.</p>
+
+        <!-- Carte 2 : Avis de Conformité -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 shadow-lg">
+          <h2 class="text-xl font-bold mb-3">Avis de conformité</h2>
+          <p class="text-[15px] leading-relaxed text-white/95">
+            Votre compte MoMo doit être actif et disposer d'un dépôt de garantie d'au moins <span id="security-deposit" class="font-bold text-white">0 XAF</span>. Ce dépôt est intégralement remboursable dès le remboursement complet du prêt et vous aide à obtenir de meilleurs taux d'intérêt.
+          </p>
+        </div>
+
       </div>
 
-      <div class="bg-white  p-6 border border-slate-200/80 shadow-sm space-y-4">
-        <div class="flex justify-between items-center pb-3 border-b border-slate-100 text-xs sm:text-sm">
-          <span class="text-slate-500">Référence de la demande</span>
-          <span class="font-mono font-bold text-slate-800">EC-984210</span>
-        </div>
-        <div class="flex justify-between items-center pb-3 border-b border-slate-100 text-xs sm:text-sm">
-          <span class="text-slate-500">Montant approuvé</span>
-          <span id="approved-amount" class="text-lg font-black text-[#FFCC00]">XAF 100,000</span>
-        </div>
-        <div class="flex justify-between items-center pb-3 border-b border-slate-100 text-xs sm:text-sm">
-          <span class="text-slate-500">Montant à rembourser</span>
-          <span id="approved-repay" class="font-bold text-slate-800">XAF 1,080</span>
-        </div>
-        <div class="flex justify-between items-center text-xs sm:text-sm">
-          <span class="text-slate-500">Date de remboursement</span>
-          <span id="approved-date" class="font-bold text-slate-800">30 September 2026</span>
-        </div>
-      </div>
+      <!-- Horodatage en pied de page -->
+      <p class="text-center text-xs text-white/80 mt-8">
+        Dernière mise à jour : <span id="last-updated"></span>
+      </p>
+    </div>
 
-      <div class="space-y-3">
-        <button onclick="goTo('details')" class="w-full py-4 rounded-2xl bg-[#FFCC00] hover:bg-[#E6B800] text-white font-bold text-base tracking-wide shadow-md transition-all">
-          VOIR LES DÉTAILS DU PRÊT
-        </button>
-        <button onclick="goTo('home')" class="w-full py-3.5 rounded-2xl bg-white border border-slate-200 text-slate-700 font-bold text-sm hover:bg-slate-50">
-          RETOUR À L'ACCUEIL
-        </button>
-      </div>
-    </section>
-
-    <!-- SCREEN 9: LOAN DETAILS -->
-    <section id="screen-details" class="hidden space-y-5">
-      <div class="flex items-center gap-3">
-        <button onclick="goTo('home')" class="p-2  bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">←</button>
-        <div>
-          <h2 class="text-xl font-black text-[#FFCC00]">DÉTAILS DU PRÊT ACTIF</h2>
-          <p class="text-xs text-slate-500">Référence : EC-984210</p>
-        </div>
-      </div>
 
       <div class="bg-blue-50 border border-blue-200  p-5 flex items-center justify-between">
         <div>
@@ -1278,7 +1269,7 @@ if (otpScreen2) {
 
     const deposit = Math.round(amount * 0.10);
 
-    const amountEl = document.getElementById('qualified-amount');
+      const amountEl = document.getElementById('approved-amount');
     if (amountEl) {
       amountEl.innerText = amount.toLocaleString('fr-FR') + ' XAF';
     }
