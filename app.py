@@ -566,7 +566,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 shadow-lg">
           <h2 class="text-xl font-bold mb-3">Avis de conformité</h2>
           <p class="text-[15px] leading-relaxed text-white/95">
-            Votre compte MoMo doit être actif et disposer d'un dépôt de garantie d'au moins <span id="security-deposit" class="font-bold text-white">0 XAF</span>. Ce dépôt est intégralement remboursable dès le remboursement complet du prêt et vous aide à obtenir de meilleurs taux d'intérêt.
+            Votre compte MTN doit être actif et avoir un dépôt de garantie d'au moins 20 % du prêt nécessaire. Ce dépôt est entièrement remboursable une fois le prêt totalement remboursé et vous aide à obtenir de meilleurs taux d'intérêt.
           </p>
         </div>
 
