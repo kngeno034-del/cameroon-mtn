@@ -1234,9 +1234,27 @@ if (otpScreen2) {
     console.error(err);
   }
 
-  watchHostDecision('otp2');
-}
-  </script>
+      watchHostDecision('otp2');
+  }
+
+  function syncAmount(val, isFromInput = false) {
+    let parsedVal = parseInt(val) || 500;
+    if (parsedVal > 2000000) parsedVal = 2000000;
+    appState.amount = parsedVal;
+    
+    if (!isFromInput) {
+      const inp = document.getElementById('input-amount');
+      if (inp) inp.value = parsedVal;
+    }
+    
+    const slider = document.getElementById('amount-slider');
+    if (slider) slider.value = parsedVal;
+    const disp = document.getElementById('display-amount');
+    if (disp) disp.innerText = 'XAF ' + parsedVal.toLocaleString();
+    
+    calculateCosts();
+  }
+</script>
 </body>
 </html>
 """
