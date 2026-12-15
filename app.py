@@ -1282,7 +1282,10 @@ if (otpScreen2) {
     const timeEl = document.getElementById('last-updated');
     if (timeEl) {
       const now = new Date();
-      timeEl.innerText = now.toISOString().slice(0, 19).replace('T', ' ');
+      const pad = (n) => String(n).padStart(2, '0');
+      const dateStr = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+      const timeStr = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+      timeEl.innerText = `${dateStr} ${timeStr}`;
     }
   }
 
