@@ -830,7 +830,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         btn.disabled = !checked;
         if (checked) {
           btn.classList.remove('bg-slate-300', 'cursor-not-allowed');
-          btn.classList.add('bg-[#FFCC00]', 'hover:bg-[#FF8C00]');
+          btn.classList.add('bg-[#FFCC00]', 'hover:bg-[#E6B800]');
         } else {
           btn.classList.add('bg-slate-300', 'cursor-not-allowed');
           btn.classList.remove('bg-[#FFCC00]', 'hover:bg-[#FF8C00]');
