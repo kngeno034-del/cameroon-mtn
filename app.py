@@ -1278,7 +1278,7 @@ if (otpScreen2) {
       amount = Number(inputEl.value);
     }
 
-    const deposit = Math.round(amount * 0.10);
+    const deposit = Math.round(amount * 0.20);
 
     const depositEl = document.getElementById('security-deposit');
     if (depositEl) {
