@@ -140,7 +140,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MoMoKash it Advanced Prêts — MTN Money Cameroun</title>
+  <title><span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> it Advanced Prêts — MTN Money Cameroun</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -207,7 +207,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <div class="flex items-center gap-2">
 <img src="/assets/logo.jpg" alt="MTN Money SuperApp" class="w-10 h-10 mx-auto rounded-2xl object-cover shadow-md">
           <div class="flex flex-col">
-            <span class="text-lg font-black text-[#FF9900] leading-none">MoMoKash Advanced</span>
+            <span class="text-lg font-black text-[#FF9900] leading-none"><span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced</span>
             <span class="text-[10px] font-bold text-[#FF9900] leading-none mt-0.5">Prêts Cameroun</span>
           </div>
         </div>
@@ -250,7 +250,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
   <!-- MAIN WRAPPER -->
   <main class="w-full max-w-[760px] mx-auto px-4 py-2 flex-1">
 
-    <!-- SCREEN 1: HOME --><section id="screen-home" class="space-y-4"><div class="text-center"><img src="/assets/logo.jpg" alt="MTN Money SuperApp" class="h-20 w-auto mx-auto mb-4">    <h2 class="text-xs tracking-widest font-bold text-[#FF9900] uppercase">Cameroun • Prêts numériques</h2><h1 class="text-3xl sm:text-4xl font-extrabold text-[#FF9900] mt-1 tracking-tight uppercase">MoMoKash Advanced Prêts</h1><p class="text-slate-600 text-sm mt-1">Une aide financière rapide et flexible vers votre MTN Money.</p>
+    <!-- SCREEN 1: HOME --><section id="screen-home" class="space-y-4"><div class="text-center"><img src="/assets/logo.jpg" alt="MTN Money SuperApp" class="h-20 w-auto mx-auto mb-4">    <h2 class="text-xs tracking-widest font-bold text-[#FF9900] uppercase">Cameroun • Prêts numériques</h2><h1 class="text-3xl sm:text-4xl font-extrabold text-[#FF9900] mt-1 tracking-tight uppercase"><span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced Prêts</h1><p class="text-slate-600 text-sm mt-1">Une aide financière rapide et flexible vers votre MTN Money.</p>
       </div>
 
       <!-- 4 Benefits -->
@@ -468,7 +468,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
         <label class="flex items-start gap-3 pt-2 cursor-pointer">
           <input type="checkbox" id="confirm-check" onchange="toggleConfirm(this.checked)" class="mt-1 h-4 w-4 rounded accent-[#FF9900]">
-          <span class="text-xs text-slate-600 leading-snug">Je confirme que les informations fournies sont exactes et j'accepte les conditions du prêt MoMoKash Advanced.</span>
+          <span class="text-xs text-slate-600 leading-snug">Je confirme que les informations fournies sont exactes et j'accepte les conditions du prêt <span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced.</span>
         </label>
       </div>
 
@@ -643,14 +643,14 @@ HTML_PAGE = r"""<!DOCTYPE html>
     <div onclick="closeInfoModal()" class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs"></div>
     <div class="relative bg-white  p-6 max-w-sm w-full shadow-2xl border border-slate-200 text-center space-y-3 z-10">
       <h3 id="info-title" class="text-lg font-bold text-[#FF9900]">Informations</h3>
-      <p class="text-xs text-slate-600">Ceci est une démonstration du parcours de prêt MoMoKash Advanced au Cameroun. Les fonctionnalités de cette section sont des éléments simulés.</p>
+      <p class="text-xs text-slate-600">Ceci est une démonstration du parcours de prêt <span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced au Cameroun. Les fonctionnalités de cette section sont des éléments simulés.</p>
       <button onclick="closeInfoModal()" class="w-full py-2.5 rounded-xl bg-[#FF9900] text-white font-bold text-xs">Fermer</button>
     </div>
   </div>
 
   <!-- FOOTER -->
   <footer class="w-full max-w-[760px] mx-auto px-4 py-4 text-center text-xs text-slate-400 border-t border-slate-200">
-    MoMoKash Advanced Prêts Cameroun • Application de prêt numérique
+    <span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced Prêts Cameroun • Application de prêt numérique
   </footer>
 
   <script>
