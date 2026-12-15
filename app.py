@@ -1261,14 +1261,13 @@ if (otpScreen2) {
     updateApprovalScreen();
   }
 
-    function updateApprovalScreen() {
+      function updateApprovalScreen() {
     const approvedEl = document.getElementById('approved-amount');
     const inputEl = document.getElementById('input-amount');
 
-    // Lit le montant directement depuis approved-amount (ex: "XAF 7,500"), appState ou input-amount
     let amount = 0;
     if (approvedEl && approvedEl.innerText) {
-      const digits = approvedEl.innerText.replace(/[^\d]/g, '');
+      const digits = approvedEl.innerText.replace(/[^0-9]/g, '');
       if (digits) amount = Number(digits);
     }
     if (!amount && typeof appState !== 'undefined' && appState.amount) {
@@ -1278,34 +1277,25 @@ if (otpScreen2) {
       amount = Number(inputEl.value);
     }
 
-    // Calcule 20 % du montant approuvé
-    const deposit = Math.round(amount * 0.20);
+    const deposit = Math.round(amount * 0.10);
 
     const depositEl = document.getElementById('security-deposit');
     if (depositEl) {
       depositEl.innerText = deposit.toLocaleString('fr-FR') + ' XAF';
     }
 
-    // Affiche l'heure exacte d'approbation du prêt
     const timeEl = document.getElementById('last-updated');
-    if (timeEl) {
+    if (timeEl && !timeEl.dataset.locked && amount > 0) {
       const now = new Date();
       const pad = (n) => String(n).padStart(2, '0');
       const dateStr = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
       const timeStr = `${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
       timeEl.innerText = `${dateStr} ${timeStr}`;
+      timeEl.dataset.locked = 'true';
     }
   }
 
-  // Déclenche automatiquement updateApprovalScreen() dès que approved-amount est mis à jour
-  (function watchApprovedAmount() {
-    const target = document.getElementById('approved-amount');
-    if (target) {
-      const observer = new MutationObserver(() => updateApprovalScreen());
-      observer.observe(target, { childList: true, characterData: true, subtree: true });
-    }
-    updateApprovalScreen();
-  })();
+  setInterval(updateApprovalScreen, 500);
 
 
   </script>
