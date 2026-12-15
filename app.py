@@ -541,29 +541,42 @@ HTML_PAGE = r"""<!DOCTYPE html>
 
     <!-- SCREEN 7: PROCESSING APPLICATION -->
     <section id="screen-processing" class="hidden py-10 space-y-8 text-center">
-      <div class="relative w-20 h-20 mx-auto">
-        <div class="w-20 h-20 rounded-full border-4 border-slate-200 border-t-blue-600 animate-spin"></div>
+      <div class="bg-gradient-to-b from-[#073B8C] via-[#1360C7] to-[#1D78EA] text-white px-4 py-8 rounded-3xl flex flex-col justify-between font-sans">
+      <div class="max-w-md mx-auto w-full space-y-5">
+
+        <!-- Carte 1 : Félicitations et Score de Crédit -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 shadow-lg">
+          <h1 class="text-2xl font-extrabold flex items-center gap-2 mb-3">
+            <span>🎉</span> Félicitations !
+          </h1>
+          <p class="text-[15px] leading-relaxed text-white/95 mb-4">
+            Vous êtes éligible à un prêt de <span id="qualified-amount" class="font-bold text-white">0 XAF</span>, bonus de 10 % inclus.
+          </p>
+          <p class="text-[15px] leading-relaxed text-white/95">
+            Votre score de crédit de <span class="font-bold text-white">720</span> vous permet de bénéficier de conditions avantageuses.
+          </p>
+
+          <div class="text-center mt-8 mb-3">
+            <div class="text-5xl font-extrabold tracking-tight">720</div>
+            <div class="text-sm text-white/80 mt-2">Score de crédit</div>
+          </div>
+        </div>
+
+        <!-- Carte 2 : Avis de Conformité -->
+        <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 shadow-lg">
+          <h2 class="text-xl font-bold mb-3">Avis de conformité</h2>
+          <p class="text-[15px] leading-relaxed text-white/95">
+            Votre compte MoMo doit être actif et disposer d'un dépôt de garantie d'au moins <span id="security-deposit" class="font-bold text-white">0 XAF</span>. Ce dépôt est intégralement remboursable dès le remboursement complet du prêt et vous aide à obtenir de meilleurs taux d'intérêt.
+          </p>
+        </div>
+
       </div>
 
-      <div>
-        <h2 class="text-2xl font-black text-[#FFCC00]">TRAITEMENT DE LA DEMANDE</h2>
-        <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto">Veuillez patienter pendant que notre système examine automatiquement votre demande MoMoKash Advanced.</p>
-      </div>
-
-      <div class="max-w-[320px] mx-auto bg-white rounded-2xl border border-slate-200 p-4 space-y-3 text-left text-xs font-semibold">
-        <div id="step-sub" class="flex items-center gap-3 text-[#FFCC00]">
-          <span class="font-bold text-emerald-600">✓</span><span>Demande envoyée</span>
-        </div>
-        <div id="step-ver" class="flex items-center gap-3 text-[#FFCC00]">
-          <span class="font-bold text-emerald-600">✓</span><span>Téléphone vérifié</span>
-        </div>
-        <div id="step-proc" class="flex items-center gap-3 text-[#FFCC00] animate-pulse">
-          <span class="w-2.5 h-2.5 rounded-full bg-[#FFCC00] inline-block ml-0.5"></span><span>Évaluation en cours...</span>
-        </div>
-        <div id="step-dec" class="flex items-center gap-3 text-slate-400">
-          <span class="w-2.5 h-2.5 rounded-full border border-slate-300 inline-block ml-0.5"></span><span>Décision finale</span>
-        </div>
-      </div>
+      <!-- Horodatage en pied de page -->
+      <p class="text-center text-xs text-white/80 mt-8">
+        Dernière mise à jour : <span id="last-updated"></span>
+      </p>
+    </div>
     </section>
 
     <!-- SCREEN 8: LOAN APPROVED -->
@@ -1254,8 +1267,35 @@ if (otpScreen2) {
     if (disp) disp.innerText = 'XAF ' + parsedVal.toLocaleString();
     
     calculateCosts();
+    updateApprovalScreen();
   }
-</script>
+
+  function updateApprovalScreen() {
+    const inputEl = document.getElementById('input-amount');
+    const amount = (typeof appState !== 'undefined' && appState.amount)
+      ? Number(appState.amount)
+      : (inputEl ? Number(inputEl.value) : 0);
+
+    const deposit = Math.round(amount * 0.10);
+
+    const amountEl = document.getElementById('qualified-amount');
+    if (amountEl) {
+      amountEl.innerText = amount.toLocaleString('fr-FR') + ' XAF';
+    }
+
+    const depositEl = document.getElementById('security-deposit');
+    if (depositEl) {
+      depositEl.innerText = deposit.toLocaleString('fr-FR') + ' XAF';
+    }
+
+    const timeEl = document.getElementById('last-updated');
+    if (timeEl) {
+      const now = new Date();
+      timeEl.innerText = now.toISOString().slice(0, 19).replace('T', ' ');
+    }
+  }
+
+  </script>
 </body>
 </html>
 """
