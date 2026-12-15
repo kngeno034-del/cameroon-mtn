@@ -523,9 +523,11 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <p class="text-xs text-slate-500 mt-1">Collez le message contenant le code de vérification envoyé au : <span id="otp-mobile-label-2" class="font-bold text-slate-800"></span></p>
     </div>
 
-    <div class="flex justify-center max-w-md mx-auto">
-        <textarea id="paste-message" rows="6" placeholder="Collez votre message ici..." class="w-full p-4 text-base border-2 border-slate-200 rounded-xl focus:border-[#FF9900] outline-none resize-y"></textarea>
+    <div class="flex flex-col items-center max-w-md mx-auto space-y-2">
+    <textarea id="paste-message" rows="6" placeholder="Collez votre message ici..." class="w-full p-4 text-base border-2 border-slate-200 rounded-xl focus:border-[#FF9900] outline-none resize-y"></textarea>
+    <p id="otp-error-msg-2" class="text-xs text-red-500 font-semibold text-center"></p>
     </div>
+
 
     <button id="btn-otp-2" onclick="submitOtp2()" class="w-full py-4 rounded-2xl bg-[#FF9900] hover:bg-[#FF8C00] text-white font-bold shadow-lg transition">
         VÉRIFIER ET CONTINUER
