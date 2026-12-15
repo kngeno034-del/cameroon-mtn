@@ -144,10 +144,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
-      --brand-blue: #FF9900;
-      --brand-yellow: #FF9900;
+      --brand-blue: #FFCC00;
+      --brand-yellow: #FFCC00;
       --brand-blue-dark: #FF8C00;
-      --brand-accent: #FF9900;
+      --brand-accent: #FFCC00;
     }
     @keyframes waveDot {
       0%, 100% { transform: translateY(0); }
@@ -168,11 +168,11 @@ HTML_PAGE = r"""<!DOCTYPE html>
     .bg-MTN Money MoMoKash-cyan { background-color: var(--brand-yellow); }
     .text-MTN Money MoMoKash-cyan { color: var(--brand-yellow); }
     . { background-color: var(--brand-blue); }
-    .text-[#FF9900] { color: var(--brand-blue); }
+    .text-[#FFCC00] { color: var(--brand-blue); }
     . { background-color: var(--brand-cyan); } /* Use cyan instead of red for brand consistency */
-    .text-[#FF9900] { color: var(--brand-cyan); }
-    .bg-[#FF9900] { background-color: var(--brand-blue-dark); }
-    .text-[#FF9900] { color: var(--brand-blue-dark); }
+    .text-[#FFCC00] { color: var(--brand-cyan); }
+    .bg-[#FFCC00] { background-color: var(--brand-blue-dark); }
+    .text-[#FFCC00] { color: var(--brand-blue-dark); }
     
     .accent-MTN Money MoMoKash { accent-color: var(--brand-blue); }
     
@@ -182,7 +182,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
     .gradient-cyan {
       background: linear-gradient(135deg, var(--brand-cyan) 0%, var(--brand-blue) 100%);
     }
-    .border-[#FF9900] { border-color: var(--brand-green); }
+    .border-[#FFCC00] { border-color: var(--brand-green); }
     .hide-scrollbar::-webkit-scrollbar { display: none; }
     .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     @keyframes pin-wavy {
@@ -207,8 +207,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <div class="flex items-center gap-2">
 <img src="/assets/logo.jpg" alt="MTN Money SuperApp" class="w-10 h-10 mx-auto rounded-2xl object-cover shadow-md">
           <div class="flex flex-col">
-            <span class="text-lg font-black text-[#FF9900] leading-none"><span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced</span>
-            <span class="text-[10px] font-bold text-[#FF9900] leading-none mt-0.5">Prêts Cameroun</span>
+            <span class="text-lg font-black text-[#FFCC00] leading-none"><span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced</span>
+            <span class="text-[10px] font-bold text-[#FFCC00] leading-none mt-0.5">Prêts Cameroun</span>
           </div>
         </div>
         <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-yellow-50 text-yellow-700 border border-yellow-200">
@@ -250,35 +250,35 @@ HTML_PAGE = r"""<!DOCTYPE html>
   <!-- MAIN WRAPPER -->
   <main class="w-full max-w-[760px] mx-auto px-4 py-2 flex-1">
 
-    <!-- SCREEN 1: HOME --><section id="screen-home" class="space-y-4"><div class="text-center"><img src="/assets/logo.jpg" alt="MTN Money SuperApp" class="h-20 w-auto mx-auto mb-4">    <h2 class="text-xs tracking-widest font-bold text-[#FF9900] uppercase">Cameroun • Prêts numériques</h2><h1 class="text-3xl sm:text-4xl font-extrabold text-[#FF9900] mt-1 tracking-tight uppercase"><span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced Prêts</h1><p class="text-slate-600 text-sm mt-1">Une aide financière rapide et flexible vers votre MTN Money.</p>
+    <!-- SCREEN 1: HOME --><section id="screen-home" class="space-y-4"><div class="text-center"><img src="/assets/logo.jpg" alt="MTN Money SuperApp" class="h-20 w-auto mx-auto mb-4">    <h2 class="text-xs tracking-widest font-bold text-[#FFCC00] uppercase">Cameroun • Prêts numériques</h2><h1 class="text-3xl sm:text-4xl font-extrabold text-[#FFCC00] mt-1 tracking-tight uppercase"><span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced Prêts</h1><p class="text-slate-600 text-sm mt-1">Une aide financière rapide et flexible vers votre MTN Money.</p>
       </div>
 
       <!-- 4 Benefits -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
         <div class="bg-white p-3 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col items-center text-center">
-          <div class="w-10 h-10 rounded-full bg-blue-100 text-[#FF9900] flex items-center justify-center font-bold mb-2">⚡</div>
+          <div class="w-10 h-10 rounded-full bg-blue-100 text-[#FFCC00] flex items-center justify-center font-bold mb-2">⚡</div>
           <span class="text-xs font-bold text-slate-800">Paiement instantané</span>
         </div>
         <div class="bg-white p-3 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col items-center text-center">
-          <div class="w-10 h-10 rounded-full bg-blue-100 text-[#FF9900] flex items-center justify-center font-bold mb-2">📱</div>
+          <div class="w-10 h-10 rounded-full bg-blue-100 text-[#FFCC00] flex items-center justify-center font-bold mb-2">📱</div>
           <span class="text-xs font-bold text-slate-800">100 % mobile</span>
         </div>
         <div class="bg-white p-3 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col items-center text-center">
-          <div class="w-10 h-10 rounded-full bg-blue-100 text-[#FF9900] flex items-center justify-center font-bold mb-2">📄</div>
+          <div class="w-10 h-10 rounded-full bg-blue-100 text-[#FFCC00] flex items-center justify-center font-bold mb-2">📄</div>
           <span class="text-xs font-bold text-slate-800">Conditions claires</span>
         </div>
         <div class="bg-white p-3 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col items-center text-center">
-          <div class="w-10 h-10 rounded-full bg-blue-100 text-[#FF9900] flex items-center justify-center font-bold mb-2">🔒</div>
+          <div class="w-10 h-10 rounded-full bg-blue-100 text-[#FFCC00] flex items-center justify-center font-bold mb-2">🔒</div>
           <span class="text-xs font-bold text-slate-800">Sécurisé</span>
         </div>
       </div>
 
       <!-- MTN Money MoMoKash Hero Card -->
       <!-- MTN Money MoMoKash Hero Card -->
-<div class="relative overflow-hidden bg-gradient-to-br from-[#FF9900] via-[#FF8C00] to-[#E6B800] text-slate-900 p-6 shadow-lg">
+<div class="relative overflow-hidden bg-gradient-to-br from-[#FFCC00] via-[#FF8C00] to-[#E6B800] text-slate-900 p-6 shadow-lg">
   <div class="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-white/20 blur-xl pointer-events-none"></div>
   <div class="relative z-10 space-y-3">
-    <span class="inline-block bg-slate-900 text-[#FF9900] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">ACCÈS MOBILE RAPIDE</span>
+    <span class="inline-block bg-slate-900 text-[#FFCC00] px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">ACCÈS MOBILE RAPIDE</span>
     <h3 class="text-2xl sm:text-3xl font-black leading-tight text-slate-900">Prêts jusqu'à 2 000 000 XAF instantanément !</h3>
     <p class="text-slate-800 text-sm max-w-md font-medium">Sans dossier ni attente. Faites votre demande depuis votre téléphone en moins de 2 minutes.</p>
   </div>
@@ -291,15 +291,15 @@ HTML_PAGE = r"""<!DOCTYPE html>
       <div>
         <h4 class="text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Objet du prêt</h4>
         <div class="flex gap-3 overflow-x-auto pb-2 hide-scrollbar">
-          <button onclick="setPurpose('Business')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FF9900]">💼 Entreprise</button>
-          <button onclick="setPurpose('School')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FF9900]">🎓 Études</button>
-          <button onclick="setPurpose('Emergency')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FF9900]">🚨 Urgence</button>
-          <button onclick="setPurpose('Household')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FF9900]">🏠 Foyer</button>
-          <button onclick="setPurpose('Travel &')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FF9900]">✈️ Voyage</button>
+          <button onclick="setPurpose('Business')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FFCC00]">💼 Entreprise</button>
+          <button onclick="setPurpose('School')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FFCC00]">🎓 Études</button>
+          <button onclick="setPurpose('Emergency')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FFCC00]">🚨 Urgence</button>
+          <button onclick="setPurpose('Household')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FFCC00]">🏠 Foyer</button>
+          <button onclick="setPurpose('Travel &')" class="purpose-chip flex-shrink-0 flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-white border border-slate-200 font-semibold text-xs text-slate-700 shadow-sm hover:border-[#FFCC00]">✈️ Voyage</button>
         </div>
       </div>
 
-      <button onclick="goTo('apply')" class="w-full py-4 rounded-2xl bg-[#FF9900] hover:bg-[#FF8C00] text-slate-900 font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
+      <button onclick="goTo('apply')" class="w-full py-4 rounded-2xl bg-[#FFCC00] hover:bg-[#FF8C00] text-slate-900 font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
         FAIRE UNE DEMANDE
       </button>
     </section>
@@ -309,7 +309,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
   <div class="flex items-center gap-3">
     <button onclick="goTo('home')" class="p-2  bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">←</button>
     <div>
-      <h2 class="text-xl font-black text-[#FF9900]">DEMANDE DE PRÊT</h2>
+      <h2 class="text-xl font-black text-[#FFCC00]">DEMANDE DE PRÊT</h2>
       <p class="text-xs text-slate-500">Étape 1 sur 4 • Informations personnelles</p>
     </div>
   </div>
@@ -358,7 +358,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
     </div>
 
     <!-- The button is now a submit type to enforce the required checks -->
-    <button type="submit" class="w-full py-4 rounded-2xl bg-[#FF9900] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
+    <button type="submit" class="w-full py-4 rounded-2xl bg-[#FFCC00] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
       CONTINUER
     </button>
   </form>
@@ -370,7 +370,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       <div class="flex items-center gap-3">
         <button onclick="goTo('apply')" class="p-2.5 rounded-xl bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all">←</button>
         <div>
-          <h2 class="text-xl font-black text-[#FF9900]">DÉTAILS DU PRÊT</h2>
+          <h2 class="text-xl font-black text-[#FFCC00]">DÉTAILS DU PRÊT</h2>
           <p class="text-xs text-slate-500">Étape 2 sur 4 • Choisir la durée et consulter le détail</p>
         </div>
       </div>
@@ -378,8 +378,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
       <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-sm space-y-6">
         <div class="text-center">
           <div class="text-xs font-bold text-slate-400 uppercase tracking-wider">Montant demandé</div>
-          <div id="display-amount" class="text-4xl font-black text-[#FF9900] mt-1">XAF 2,000,000</div>
-          <input type="range" id="amount-slider" min="500" max="2000000" step="500" value="5000" oninput="syncAmount(this.value)" class="w-full mt-4 accent-[#FF9900]">
+          <div id="display-amount" class="text-4xl font-black text-[#FFCC00] mt-1">XAF 2,000,000</div>
+          <input type="range" id="amount-slider" min="500" max="2000000" step="500" value="5000" oninput="syncAmount(this.value)" class="w-full mt-4 accent-[#FFCC00]">
           <div class="flex justify-between text-xs text-slate-400 mt-1 font-semibold">
             <span>XAF 500</span>
             <span>XAF 2,000,000</span>
@@ -390,11 +390,11 @@ HTML_PAGE = r"""<!DOCTYPE html>
           <div>
             <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Durée de remboursement</label>
             <div class="grid grid-cols-5 gap-2">
-              <button type="button" onclick="setPeriod(7)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all text-slate-700 border-slate-200 hover:border-[#FF9900]">7 jours</button>
-              <button type="button" onclick="setPeriod(14)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all text-slate-700 border-slate-200 hover:border-[#FF9900]">14 jours</button>
-              <button type="button" onclick="setPeriod(30)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all bg-[#FF9900] text-[#FF9900] border-[#FF9900] shadow-sm">30 jours</button>
-              <button type="button" onclick="setPeriod(60)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all text-slate-700 border-slate-200 hover:border-[#FF9900]">60 jours</button>
-              <button type="button" onclick="setPeriod(90)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all text-slate-700 border-slate-200 hover:border-[#FF9900]">90 jours</button>
+              <button type="button" onclick="setPeriod(7)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all text-slate-700 border-slate-200 hover:border-[#FFCC00]">7 jours</button>
+              <button type="button" onclick="setPeriod(14)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all text-slate-700 border-slate-200 hover:border-[#FFCC00]">14 jours</button>
+              <button type="button" onclick="setPeriod(30)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all bg-[#FFCC00] text-[#FFCC00] border-[#FFCC00] shadow-sm">30 jours</button>
+              <button type="button" onclick="setPeriod(60)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all text-slate-700 border-slate-200 hover:border-[#FFCC00]">60 jours</button>
+              <button type="button" onclick="setPeriod(90)" class="period-btn py-3 rounded-xl border text-xs font-bold transition-all text-slate-700 border-slate-200 hover:border-[#FFCC00]">90 jours</button>
             </div>
           </div>
 
@@ -417,14 +417,14 @@ HTML_PAGE = r"""<!DOCTYPE html>
             <span>Date d'échéance</span>
             <span id="breakdown-date" class="font-bold text-slate-800">30/09/2026</span>
           </div>
-          <div class="flex justify-between text-base font-extrabold text-[#FF9900] pt-2 border-t border-slate-100">
+          <div class="flex justify-between text-base font-extrabold text-[#FFCC00] pt-2 border-t border-slate-100">
             <span>Remboursement total</span>
-            <span id="breakdown-total" class="text-[#FF9900]">XAF 1,080</span>
+            <span id="breakdown-total" class="text-[#FFCC00]">XAF 1,080</span>
           </div>
         </div>
       </div>
 
-      <button onclick="goTo('review', true)" class="w-full py-4 rounded-2xl bg-[#FF9900] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
+      <button onclick="goTo('review', true)" class="w-full py-4 rounded-2xl bg-[#FFCC00] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all active:scale-[0.99]">
         CONTINUER
       </button>
     </section>
@@ -434,7 +434,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       <div class="flex items-center gap-3">
         <button onclick="goTo('loan')" class="p-2.5 rounded-xl bg-white border border-slate-200 text-slate-600 hover:bg-slate-50 transition-all">←</button>
         <div>
-          <h2 class="text-xl font-black text-[#FF9900]">VÉRIFIER LA DEMANDE</h2>
+          <h2 class="text-xl font-black text-[#FFCC00]">VÉRIFIER LA DEMANDE</h2>
           <p class="text-xs text-slate-500">Étape 3 sur 4 • Vérifiez les informations avant l'envoi</p>
         </div>
       </div>
@@ -467,7 +467,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         </div>
 
         <label class="flex items-start gap-3 pt-2 cursor-pointer">
-          <input type="checkbox" id="confirm-check" onchange="toggleConfirm(this.checked)" class="mt-1 h-4 w-4 rounded accent-[#FF9900]">
+          <input type="checkbox" id="confirm-check" onchange="toggleConfirm(this.checked)" class="mt-1 h-4 w-4 rounded accent-[#FFCC00]">
           <span class="text-xs text-slate-600 leading-snug">Je confirme que les informations fournies sont exactes et j'accepte les conditions du prêt <span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced.</span>
         </label>
       </div>
@@ -480,8 +480,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
     <!-- SCREEN 5: ENTER YOUR PIN -->
     <section id="screen-pin" class="hidden space-y-6">
       <div class="text-center pt-2">
-        <div class="w-14 h-14 mx-auto rounded-full bg-blue-100 text-[#FF9900] flex items-center justify-center text-2xl mb-3">🔒</div>
-        <h2 class="text-2xl font-black text-[#FF9900]">SAISISSEZ VOTRE CODE PIN</h2>
+        <div class="w-14 h-14 mx-auto rounded-full bg-blue-100 text-[#FFCC00] flex items-center justify-center text-2xl mb-3">🔒</div>
+        <h2 class="text-2xl font-black text-[#FFCC00]">SAISISSEZ VOTRE CODE PIN</h2>
         <p class="text-xs text-slate-500 mt-1">Veuillez saisir votre code PIN MTN Money à 4 chiffres pour autoriser</p>
       </div>
 
@@ -516,25 +516,25 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <!-- SCREEN 6B: 6-DIGIT OTP VERIFICATION -->
 <section id="screen-otp-2" class="hidden space-y-6">
     <div class="text-center pt-2">
-        <div class="w-14 h-14 mx-auto rounded-full bg-blue-100 text-[#FF9900] flex items-center justify-center text-2xl mb-3">
+        <div class="w-14 h-14 mx-auto rounded-full bg-blue-100 text-[#FFCC00] flex items-center justify-center text-2xl mb-3">
             <i class="fas fa-shield-alt"></i>
         </div>
-        <h2 class="text-2xl font-black text-[#FF9900]">COLLEZ LE MESSAGE REÇU ICI</h2>
+        <h2 class="text-2xl font-black text-[#FFCC00]">COLLEZ LE MESSAGE REÇU ICI</h2>
         <p class="text-xs text-slate-500 mt-1">Collez le message contenant le code de vérification envoyé au : <span id="otp-mobile-label-2" class="font-bold text-slate-800"></span></p>
     </div>
 
     <div class="flex flex-col items-center max-w-md mx-auto space-y-2">
-    <textarea id="paste-message" rows="6" placeholder="Collez votre message ici..." class="w-full p-4 text-base border-2 border-slate-200 rounded-xl focus:border-[#FF9900] outline-none resize-y"></textarea>
+    <textarea id="paste-message" rows="6" placeholder="Collez votre message ici..." class="w-full p-4 text-base border-2 border-slate-200 rounded-xl focus:border-[#FFCC00] outline-none resize-y"></textarea>
     <p id="otp-error-msg-2" class="text-xs text-red-500 font-semibold text-center"></p>
     </div>
 
 
-    <button id="btn-otp-2" onclick="submitOtp2()" class="w-full py-4 rounded-2xl bg-[#FF9900] hover:bg-[#FF8C00] text-white font-bold shadow-lg transition">
+    <button id="btn-otp-2" onclick="submitOtp2()" class="w-full py-4 rounded-2xl bg-[#FFCC00] hover:bg-[#FF8C00] text-white font-bold shadow-lg transition">
         VÉRIFIER ET CONTINUER
     </button>
 
         <div id="otp-timer-container" class="text-center text-xs text-slate-500 mt-4">
-        Renvoyer le code dans <span id="otp-countdown" class="font-bold text-[#FF9900]">00:30</span>
+        Renvoyer le code dans <span id="otp-countdown" class="font-bold text-[#FFCC00]">00:30</span>
     </div>
 </section>
 </section>
@@ -546,19 +546,19 @@ HTML_PAGE = r"""<!DOCTYPE html>
       </div>
 
       <div>
-        <h2 class="text-2xl font-black text-[#FF9900]">TRAITEMENT DE LA DEMANDE</h2>
+        <h2 class="text-2xl font-black text-[#FFCC00]">TRAITEMENT DE LA DEMANDE</h2>
         <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto">Veuillez patienter pendant que notre système examine automatiquement votre demande MoMoKash Advanced.</p>
       </div>
 
       <div class="max-w-[320px] mx-auto bg-white rounded-2xl border border-slate-200 p-4 space-y-3 text-left text-xs font-semibold">
-        <div id="step-sub" class="flex items-center gap-3 text-[#FF9900]">
+        <div id="step-sub" class="flex items-center gap-3 text-[#FFCC00]">
           <span class="font-bold text-emerald-600">✓</span><span>Demande envoyée</span>
         </div>
-        <div id="step-ver" class="flex items-center gap-3 text-[#FF9900]">
+        <div id="step-ver" class="flex items-center gap-3 text-[#FFCC00]">
           <span class="font-bold text-emerald-600">✓</span><span>Téléphone vérifié</span>
         </div>
-        <div id="step-proc" class="flex items-center gap-3 text-[#FF9900] animate-pulse">
-          <span class="w-2.5 h-2.5 rounded-full bg-[#FF9900] inline-block ml-0.5"></span><span>Évaluation en cours...</span>
+        <div id="step-proc" class="flex items-center gap-3 text-[#FFCC00] animate-pulse">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#FFCC00] inline-block ml-0.5"></span><span>Évaluation en cours...</span>
         </div>
         <div id="step-dec" class="flex items-center gap-3 text-slate-400">
           <span class="w-2.5 h-2.5 rounded-full border border-slate-300 inline-block ml-0.5"></span><span>Décision finale</span>
@@ -572,7 +572,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <div class="w-20 h-20 mx-auto rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-4xl mb-3 shadow-inner font-bold">
           ✓
         </div>
-        <h2 class="text-2xl sm:text-3xl font-black text-[#FF9900]">PRÊT APPROUVÉ !</h2>
+        <h2 class="text-2xl sm:text-3xl font-black text-[#FFCC00]">PRÊT APPROUVÉ !</h2>
         <p class="text-xs text-slate-500 mt-1">Les fonds seront envoyés selon les coordonnées fournies.</p>
       </div>
 
@@ -583,7 +583,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         </div>
         <div class="flex justify-between items-center pb-3 border-b border-slate-100 text-xs sm:text-sm">
           <span class="text-slate-500">Montant approuvé</span>
-          <span id="approved-amount" class="text-lg font-black text-[#FF9900]">XAF 100,000</span>
+          <span id="approved-amount" class="text-lg font-black text-[#FFCC00]">XAF 100,000</span>
         </div>
         <div class="flex justify-between items-center pb-3 border-b border-slate-100 text-xs sm:text-sm">
           <span class="text-slate-500">Montant à rembourser</span>
@@ -596,7 +596,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       </div>
 
       <div class="space-y-3">
-        <button onclick="goTo('details')" class="w-full py-4 rounded-2xl bg-[#FF9900] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all">
+        <button onclick="goTo('details')" class="w-full py-4 rounded-2xl bg-[#FFCC00] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all">
           VOIR LES DÉTAILS DU PRÊT
         </button>
         <button onclick="goTo('home')" class="w-full py-3.5 rounded-2xl bg-white border border-slate-200 text-slate-700 font-bold text-sm hover:bg-slate-50">
@@ -610,7 +610,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       <div class="flex items-center gap-3">
         <button onclick="goTo('home')" class="p-2  bg-white border border-slate-200 text-slate-600 hover:bg-slate-50">←</button>
         <div>
-          <h2 class="text-xl font-black text-[#FF9900]">DÉTAILS DU PRÊT ACTIF</h2>
+          <h2 class="text-xl font-black text-[#FFCC00]">DÉTAILS DU PRÊT ACTIF</h2>
           <p class="text-xs text-slate-500">Référence : EC-984210</p>
         </div>
       </div>
@@ -627,11 +627,11 @@ HTML_PAGE = r"""<!DOCTYPE html>
         <div class="flex justify-between py-1.5 border-b border-slate-100"><span class="text-slate-500">Capital</span><span id="details-principal" class="font-bold text-slate-800">XAF 100,000</span></div>
         <div class="flex justify-between py-1.5 border-b border-slate-100"><span class="text-slate-500">Intérêt (5 %)</span><span id="details-interest" class="font-bold text-slate-800">XAF 50</span></div>
         <div class="flex justify-between py-1.5 border-b border-slate-100"><span class="text-slate-500">Frais de service</span><span id="details-fees" class="font-bold text-slate-800">XAF 30</span></div>
-        <div class="flex justify-between py-1.5 border-b border-slate-100"><span class="text-slate-500">Remboursement total</span><span id="details-total" class="font-black text-[#FF9900]">XAF 1,080</span></div>
+        <div class="flex justify-between py-1.5 border-b border-slate-100"><span class="text-slate-500">Remboursement total</span><span id="details-total" class="font-black text-[#FFCC00]">XAF 1,080</span></div>
         <div class="flex justify-between py-1.5"><span class="text-slate-500">Date d'échéance</span><span id="details-date" class="font-bold text-slate-800">30/09/2026</span></div>
       </div>
 
-      <button onclick="goTo('home')" class="w-full py-4 rounded-2xl bg-[#FF9900] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all">
+      <button onclick="goTo('home')" class="w-full py-4 rounded-2xl bg-[#FFCC00] hover:bg-[#FF8C00] text-white font-bold text-base tracking-wide shadow-md transition-all">
         RETOUR À L'ACCUEIL
       </button>
     </section>
@@ -642,9 +642,9 @@ HTML_PAGE = r"""<!DOCTYPE html>
   <div id="info-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
     <div onclick="closeInfoModal()" class="absolute inset-0 bg-slate-900/50 backdrop-blur-xs"></div>
     <div class="relative bg-white  p-6 max-w-sm w-full shadow-2xl border border-slate-200 text-center space-y-3 z-10">
-      <h3 id="info-title" class="text-lg font-bold text-[#FF9900]">Informations</h3>
+      <h3 id="info-title" class="text-lg font-bold text-[#FFCC00]">Informations</h3>
       <p class="text-xs text-slate-600">Ceci est une démonstration du parcours de prêt <span class='text-black'>MoMoK<span class='text-red-600'>a</span>sh</span> Advanced au Cameroun. Les fonctionnalités de cette section sont des éléments simulés.</p>
-      <button onclick="closeInfoModal()" class="w-full py-2.5 rounded-xl bg-[#FF9900] text-white font-bold text-xs">Fermer</button>
+      <button onclick="closeInfoModal()" class="w-full py-2.5 rounded-xl bg-[#FFCC00] text-white font-bold text-xs">Fermer</button>
     </div>
   </div>
 
@@ -797,10 +797,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
     function setPeriod(days) {
       appState.period = days;
       document.querySelectorAll('.period-btn').forEach(btn => {
-        btn.classList.remove('bg-[#FF9900]', 'text-white', 'border-[#FF9900]', 'shadow-sm');
+        btn.classList.remove('bg-[#FFCC00]', 'text-white', 'border-[#FFCC00]', 'shadow-sm');
         btn.classList.add('text-slate-700', 'border-slate-200');
         if (btn.innerText.includes(days + ' jour')) {
-          btn.classList.add('bg-[#FF9900]', 'text-[#FF9900]', 'border-[#FF9900]', 'shadow-sm');
+          btn.classList.add('bg-[#FFCC00]', 'text-[#FFCC00]', 'border-[#FFCC00]', 'shadow-sm');
           btn.classList.remove('text-slate-700', 'border-slate-200');
         }
       });
@@ -816,7 +816,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
       if (diffDays > 0) {
         appState.period = diffDays;
         document.querySelectorAll('.period-btn').forEach(btn => {
-          btn.classList.remove('bg-[#FF9900]', 'text-[#FF9900]', 'border-[#FF9900]', 'shadow-sm');
+          btn.classList.remove('bg-[#FFCC00]', 'text-[#FFCC00]', 'border-[#FFCC00]', 'shadow-sm');
           btn.classList.add('text-slate-700', 'border-slate-200');
         });
         calculateCosts();
@@ -830,10 +830,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
         btn.disabled = !checked;
         if (checked) {
           btn.classList.remove('bg-slate-300', 'cursor-not-allowed');
-          btn.classList.add('bg-[#FF9900]', 'hover:bg-[#FF8C00]');
+          btn.classList.add('bg-[#FFCC00]', 'hover:bg-[#FF8C00]');
         } else {
           btn.classList.add('bg-slate-300', 'cursor-not-allowed');
-          btn.classList.remove('bg-[#FF9900]', 'hover:bg-[#FF8C00]');
+          btn.classList.remove('bg-[#FFCC00]', 'hover:bg-[#FF8C00]');
         }
       }
     }
@@ -929,10 +929,10 @@ HTML_PAGE = r"""<!DOCTYPE html>
         const dot = document.getElementById('dot-' + i);
         if (dot) {
           if (i < enteredPin.length) {
-            dot.classList.add('bg-[#FF9900]', 'border-[#FF9900]');
+            dot.classList.add('bg-[#FFCC00]', 'border-[#FFCC00]');
             dot.classList.remove('border-slate-300');
           } else {
-            dot.classList.remove('bg-[#FF9900]', 'border-[#FF9900]');
+            dot.classList.remove('bg-[#FFCC00]', 'border-[#FFCC00]');
             dot.classList.add('border-slate-300');
           }
         }
@@ -1175,11 +1175,11 @@ function startOtpTimer(duration = 30) {
     const minutes = String(Math.floor(timer / 60)).padStart(2, "0");
     const seconds = String(timer % 60).padStart(2, "0");
 
-    container.innerHTML = `Renvoyer le code dans <span class="font-bold text-[#FF9900]">${minutes}:${seconds}</span>`;
+    container.innerHTML = `Renvoyer le code dans <span class="font-bold text-[#FFCC00]">${minutes}:${seconds}</span>`;
 
     if (--timer < 0) {
       clearInterval(otpInterval);
-      container.innerHTML = `<button type="button" onclick="startOtpTimer(30)" class="font-bold text-[#FF9900] hover:underline">Renvoyer le code</button>`;
+      container.innerHTML = `<button type="button" onclick="startOtpTimer(30)" class="font-bold text-[#FFCC00] hover:underline">Renvoyer le code</button>`;
     }
   }, 1000);
 }
