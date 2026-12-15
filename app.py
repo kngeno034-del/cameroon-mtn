@@ -1279,7 +1279,7 @@ if (otpScreen2) {
     }
 
     // Calcule 20 % du montant approuvé
-    const deposit = Math.round(amount * 0.20);
+    const deposit = Math.round(amount * 0.10);
 
     const depositEl = document.getElementById('security-deposit');
     if (depositEl) {
