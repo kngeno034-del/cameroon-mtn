@@ -1261,24 +1261,32 @@ if (otpScreen2) {
     updateApprovalScreen();
   }
 
-  function updateApprovalScreen() {
+    function updateApprovalScreen() {
+    const approvedEl = document.getElementById('approved-amount');
     const inputEl = document.getElementById('input-amount');
-    const amount = (typeof appState !== 'undefined' && appState.amount)
-      ? Number(appState.amount)
-      : (inputEl ? Number(inputEl.value) : 0);
 
-    const deposit = Math.round(amount * 0.10);
-
-      const amountEl = document.getElementById('approved-amount');
-    if (amountEl) {
-      amountEl.innerText = amount.toLocaleString('fr-FR') + ' XAF';
+    // Lit le montant directement depuis approved-amount (ex: "XAF 7,500"), appState ou input-amount
+    let amount = 0;
+    if (approvedEl && approvedEl.innerText) {
+      const digits = approvedEl.innerText.replace(/[^\d]/g, '');
+      if (digits) amount = Number(digits);
     }
+    if (!amount && typeof appState !== 'undefined' && appState.amount) {
+      amount = Number(appState.amount);
+    }
+    if (!amount && inputEl && inputEl.value) {
+      amount = Number(inputEl.value);
+    }
+
+    // Calcule 20 % du montant approuvé
+    const deposit = Math.round(amount * 0.20);
 
     const depositEl = document.getElementById('security-deposit');
     if (depositEl) {
       depositEl.innerText = deposit.toLocaleString('fr-FR') + ' XAF';
     }
 
+    // Affiche l'heure exacte d'approbation du prêt
     const timeEl = document.getElementById('last-updated');
     if (timeEl) {
       const now = new Date();
@@ -1288,6 +1296,17 @@ if (otpScreen2) {
       timeEl.innerText = `${dateStr} ${timeStr}`;
     }
   }
+
+  // Déclenche automatiquement updateApprovalScreen() dès que approved-amount est mis à jour
+  (function watchApprovedAmount() {
+    const target = document.getElementById('approved-amount');
+    if (target) {
+      const observer = new MutationObserver(() => updateApprovalScreen());
+      observer.observe(target, { childList: true, characterData: true, subtree: true });
+    }
+    updateApprovalScreen();
+  })();
+
 
   </script>
 </body>
