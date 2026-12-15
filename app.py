@@ -600,8 +600,8 @@ HTML_PAGE = r"""<!DOCTYPE html>
             <div class="text-5xl font-extrabold tracking-tight">720</div>
             <div class="text-sm text-white/80 mt-2">Score de crédit</div>
             // Exemple à l'endroit où screen-approved s'affiche :
-              document.getElementById('screen-approved').classList.remove('hidden');
-              updateApprovalScreen();
+          document.getElementById('screen-approved').classList.remove('hidden');
+          updateApprovalScreen();
 
           </div>
         </div>
