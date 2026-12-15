@@ -535,6 +535,7 @@ HTML_PAGE = r"""<!DOCTYPE html>
         Renvoyer le code dans <span id="otp-countdown" class="font-bold text-[#FF9900]">00:30</span>
     </div>
 </section>
+ </section>
     <!-- SCREEN 7: PROCESSING APPLICATION -->
     <section id="screen-processing" class="hidden py-10 space-y-8 text-center">
       <div class="relative w-20 h-20 mx-auto">
